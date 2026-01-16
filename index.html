@@ -78,7 +78,7 @@
         
         /* Hero Section */
         .hero {
-            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://picsum.photos/seed/cakehero/1600/800.jpg');
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://picsum.photos/seed/cakestore/1600/800.jpg');
             background-size: cover;
             background-position: center;
             height: 500px;
@@ -564,6 +564,11 @@
             color: #bbb;
         }
         
+        .footer-credits {
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+        
         /* Modal */
         .product-modal {
             display: none;
@@ -786,7 +791,7 @@
                 <div class="col-md-3 col-sm-6">
                     <div class="category-card" data-category="birthday">
                         <div class="category-img">
-                            <img src="https://picsum.photos/seed/birthday/400/300.jpg" alt="Birthday Cakes">
+                            <img src="https://picsum.photos/seed/birthdaycake/400/300.jpg" alt="Birthday Cakes">
                         </div>
                         <div class="category-content">
                             <h3>Birthday Cakes</h3>
@@ -797,7 +802,7 @@
                 <div class="col-md-3 col-sm-6">
                     <div class="category-card" data-category="wedding">
                         <div class="category-img">
-                            <img src="https://picsum.photos/seed/wedding/400/300.jpg" alt="Wedding Cakes">
+                            <img src="https://picsum.photos/seed/weddingcake/400/300.jpg" alt="Wedding Cakes">
                         </div>
                         <div class="category-content">
                             <h3>Wedding Cakes</h3>
@@ -808,7 +813,7 @@
                 <div class="col-md-3 col-sm-6">
                     <div class="category-card" data-category="anniversary">
                         <div class="category-img">
-                            <img src="https://picsum.photos/seed/anniversary/400/300.jpg" alt="Anniversary Cakes">
+                            <img src="https://picsum.photos/seed/anniversarycake/400/300.jpg" alt="Anniversary Cakes">
                         </div>
                         <div class="category-content">
                             <h3>Anniversary Cakes</h3>
@@ -819,7 +824,7 @@
                 <div class="col-md-3 col-sm-6">
                     <div class="category-card" data-category="custom">
                         <div class="category-img">
-                            <img src="https://picsum.photos/seed/custom/400/300.jpg" alt="Custom Cakes">
+                            <img src="https://picsum.photos/seed/customcake/400/300.jpg" alt="Custom Cakes">
                         </div>
                         <div class="category-content">
                             <h3>Custom Cakes</h3>
@@ -948,7 +953,10 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2023 Super Fresh Cakes. All Rights Reserved.</p>
+                <p>&copy; <span id="currentYear"></span> Super Fresh Cakes. All Rights Reserved.</p>
+                <div class="footer-credits">
+                    <p>Developed by Philpeace | Managed by Tracy Mumo</p>
+                </div>
             </div>
         </div>
     </footer>
@@ -1010,7 +1018,7 @@
                 name: "Chocolate Delight",
                 category: "birthday",
                 price: 2500,
-                image: "https://picsum.photos/seed/chocolate/400/400.jpg",
+                image: "https://picsum.photos/seed/chocolatecake/400/400.jpg",
                 badge: "Popular",
                 description: "Rich chocolate cake with layers of chocolate ganache and fresh cream. Perfect for chocolate lovers."
             },
@@ -1019,7 +1027,7 @@
                 name: "Vanilla Dream",
                 category: "birthday",
                 price: 2200,
-                image: "https://picsum.photos/seed/vanilla/400/400.jpg",
+                image: "https://picsum.photos/seed/vanillacake/400/400.jpg",
                 badge: "Bestseller",
                 description: "Classic vanilla cake with buttercream frosting and fresh strawberries."
             },
@@ -1028,7 +1036,7 @@
                 name: "Red Velvet Elegance",
                 category: "wedding",
                 price: 3500,
-                image: "https://picsum.photos/seed/redvelvet/400/400.jpg",
+                image: "https://picsum.photos/seed/redvelvetcake/400/400.jpg",
                 badge: "Premium",
                 description: "Luxurious red velvet cake with cream cheese frosting and elegant decorations."
             },
@@ -1037,7 +1045,7 @@
                 name: "Fruit Fantasy",
                 category: "anniversary",
                 price: 2800,
-                image: "https://picsum.photos/seed/fruit/400/400.jpg",
+                image: "https://picsum.photos/seed/fruitcake/400/400.jpg",
                 badge: "Fresh",
                 description: "Light sponge cake filled with fresh seasonal fruits and whipped cream."
             },
@@ -1046,7 +1054,7 @@
                 name: "Custom Photo Cake",
                 category: "custom",
                 price: 3000,
-                image: "https://picsum.photos/seed/photo/400/400.jpg",
+                image: "https://picsum.photos/seed/photocake/400/400.jpg",
                 badge: "Custom",
                 description: "Personalized cake with your favorite photo printed on edible paper."
             },
@@ -1055,7 +1063,7 @@
                 name: "Black Forest",
                 category: "birthday",
                 price: 2600,
-                image: "https://picsum.photos/seed/blackforest/400/400.jpg",
+                image: "https://picsum.photos/seed/blackforestcake/400/400.jpg",
                 badge: "Classic",
                 description: "Traditional German black forest cake with cherries, chocolate, and cream."
             },
@@ -1064,7 +1072,7 @@
                 name: "Tropical Paradise",
                 category: "anniversary",
                 price: 2700,
-                image: "https://picsum.photos/seed/tropical/400/400.jpg",
+                image: "https://picsum.photos/seed/tropicalcake/400/400.jpg",
                 badge: "Exotic",
                 description: "Exotic flavors of pineapple, coconut, and mango in a delightful cake."
             },
@@ -1073,7 +1081,7 @@
                 name: "Wedding Tower",
                 category: "wedding",
                 price: 5000,
-                image: "https://picsum.photos/seed/weddingtower/400/400.jpg",
+                image: "https://picsum.photos/seed/weddingtowercake/400/400.jpg",
                 badge: "Luxury",
                 description: "Multi-tiered wedding cake with intricate designs and premium ingredients."
             }
@@ -1101,12 +1109,16 @@
         const modalAddToCart = document.getElementById('modalAddToCart');
         const toastContainer = document.getElementById('toastContainer');
         const contactForm = document.getElementById('contactForm');
+        const currentYearElement = document.getElementById('currentYear');
 
         // Current product for modal
         let currentProduct = null;
 
         // Initialize
         document.addEventListener('DOMContentLoaded', () => {
+            // Set current year
+            currentYearElement.textContent = new Date().getFullYear();
+            
             renderProducts(products);
             updateCartUI();
             
